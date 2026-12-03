@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f2ef">
+  <meta name="description" content="NO rules Posters Daily KP№11 — галерея студенческих плакатов">
+  <title>NO rules Posters Daily KP№11</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <div class="logo-rain" id="logo-rain" aria-hidden="true"></div>
+  <div class="page">
+    <header class="site-header" id="site-header">
+      <img class="header-logo" src="assets/kp11-header.svg" alt="КП№11">
+      <div class="header-title"><span>Плакатный челлендж</span><h1>NO rules<br>Posters Daily KP№11</h1></div>
+      <img class="header-logo" src="assets/kkm-header.svg" alt="ККМ">
+    </header>
+    <section class="intro" aria-label="О челлендже">
+      <p>Мы придумали этот челлендж, чтобы пробовать разные техники и почувствовать себя свободнее в дизайне. Здесь можно ошибаться, нарушать привычные правила и делать плакаты так плохо, чтобы получилось аж хорошо.</p>
+    </section>
+    <main id="gallery" class="gallery-area">
+      <div class="gallery-heading"><h2>Постеры</h2></div>
+      <div class="gallery" id="posters"></div>
+    </main>
+    <footer><span>NO rules Posters Daily KP№11</span></footer>
+  </div>
+  <dialog id="viewer" aria-label="Просмотр постера">
+    <div class="viewer-bar"><span id="viewer-counter"></span><button type="button" id="close" aria-label="Закрыть">Закрыть ×</button></div>
+    <img id="large-poster" alt="">
+    <div class="viewer-controls"><button type="button" id="previous">← Назад</button><button type="button" id="next">Вперёд →</button></div>
+  </dialog>
+</body>
+</html>
