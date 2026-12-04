@@ -7,6 +7,8 @@
   <meta name="description" content="NO rules Posters Daily KP№11 — галерея студенческих плакатов">
   <title>NO rules Posters Daily KP№11</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/@supabase/supabase-js@2" defer></script>
+  <script src="likes-config.js" defer></script>
   <script src="main.js" defer></script>
 </head>
 <body>
@@ -34,7 +36,8 @@
   <dialog id="viewer" aria-label="Просмотр постера">
     <div class="viewer-bar"><span id="viewer-counter"></span><button type="button" id="close" aria-label="Закрыть">Закрыть ×</button></div>
     <img id="large-poster" alt="">
-    <div class="viewer-controls"><button type="button" id="previous">← Назад</button><button type="button" id="next">Вперёд →</button></div>
+    <div class="viewer-controls"><button type="button" id="previous">← Назад</button><button type="button" class="like-button viewer-like" id="viewer-like" aria-pressed="false" disabled><span class="like-icon" aria-hidden="true">♡</span><span class="like-count">…</span></button><button type="button" id="next">Вперёд →</button></div>
   </dialog>
+  <div class="visually-hidden" id="like-status" role="status" aria-live="polite"></div>
 </body>
 </html>
