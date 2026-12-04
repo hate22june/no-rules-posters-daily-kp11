@@ -120,7 +120,7 @@ async function initializeLikes(){
     await refreshCounts();
     if(likeUser)await loadMyLikes();
     likesReady=true;for(const id of posterIds)renderLike(id);
-    setInterval(()=>refreshCounts().catch(console.error),20000);
+    setInterval(()=>{refreshCounts().catch(console.error);if(likeUser)loadMyLikes().catch(console.error)},20000);
     document.addEventListener('visibilitychange',()=>{if(!document.hidden){refreshCounts().catch(console.error);if(likeUser)loadMyLikes().catch(console.error)}});
   }catch(error){likeStatus.textContent='Не удалось загрузить лайки';console.error('Likes unavailable',error)}
 }
